@@ -68,8 +68,8 @@ export const testimonials = [
 
 export const contactInfo = {
   email: "info@qoreteam.com",
-  phone: "+1 (555) 123-4567",
-  address: "Global Business Center, International District",
+  phone: "+971 7 204 2000",
+  address: "Al Shohada Road Al Hamra Industrial Zone - FZ - Ras Al Khaimah - United Arab Emirates",
   hours: "Monday - Friday: 9:00 AM - 6:00 PM (UTC)"
 };
 
