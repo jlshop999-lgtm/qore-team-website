@@ -4,7 +4,21 @@ import { companyInfo, testimonials } from '../mock';
 
 const About = () => {
   return (
-    <section id="about" className="dark-container" style={{ paddingTop: '100px', paddingBottom: '100px' }}>
+    <section 
+      id="about" 
+      className="dark-container" 
+      style={{ 
+        paddingTop: '100px', 
+        paddingBottom: '100px',
+        backgroundImage: `
+          linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.9)), 
+          url("https://images.pexels.com/photos/1470405/pexels-photo-1470405.jpeg")
+        `,
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundAttachment: 'fixed'
+      }}
+    >
       <div className="dark-content-container">
         <div style={{ textAlign: 'center', marginBottom: '80px' }}>
           <h2 className="display-large" style={{ marginBottom: '24px' }}>
@@ -18,7 +32,12 @@ const About = () => {
         {/* Company Story */}
         <div style={{ marginBottom: '80px' }}>
           <div className="dark-grid" style={{ gridTemplateColumns: '1fr 1fr', alignItems: 'center', gap: '60px' }}>
-            <div>
+            <div style={{
+              background: 'rgba(18, 18, 18, 0.9)',
+              padding: '40px',
+              backdropFilter: 'blur(10px)',
+              border: '1px solid rgba(255, 255, 255, 0.1)'
+            }}>
               <h3 className="display-medium" style={{ marginBottom: '24px' }}>
                 Founded in {companyInfo.founded}
               </h3>
@@ -33,25 +52,49 @@ const About = () => {
             </div>
             
             <div className="dark-grid" style={{ gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', textAlign: 'center' }}>
+              <div style={{ 
+                background: 'rgba(18, 18, 18, 0.9)', 
+                padding: '32px', 
+                textAlign: 'center',
+                backdropFilter: 'blur(10px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)'
+              }}>
                 <Award size={32} color="var(--brand-primary)" style={{ margin: '0 auto 16px' }} />
                 <h4 className="heading-3">Expert Leadership</h4>
                 <p className="body-small">22+ years of proven experience</p>
               </div>
               
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', textAlign: 'center' }}>
+              <div style={{ 
+                background: 'rgba(18, 18, 18, 0.9)', 
+                padding: '32px', 
+                textAlign: 'center',
+                backdropFilter: 'blur(10px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)'
+              }}>
                 <Target size={32} color="var(--brand-primary)" style={{ margin: '0 auto 16px' }} />
                 <h4 className="heading-3">UAE Focused</h4>
                 <p className="body-small">Specialized freezone expertise</p>
               </div>
               
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', textAlign: 'center' }}>
+              <div style={{ 
+                background: 'rgba(18, 18, 18, 0.9)', 
+                padding: '32px', 
+                textAlign: 'center',
+                backdropFilter: 'blur(10px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)'
+              }}>
                 <Users2 size={32} color="var(--brand-primary)" style={{ margin: '0 auto 16px' }} />
                 <h4 className="heading-3">Client-Centric</h4>
                 <p className="body-small">Tailored solutions for every business</p>
               </div>
               
-              <div style={{ background: 'var(--bg-secondary)', padding: '32px', textAlign: 'center' }}>
+              <div style={{ 
+                background: 'rgba(18, 18, 18, 0.9)', 
+                padding: '32px', 
+                textAlign: 'center',
+                backdropFilter: 'blur(10px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)'
+              }}>
                 <TrendingUp size={32} color="var(--brand-primary)" style={{ margin: '0 auto 16px' }} />
                 <h4 className="heading-3">Growth Oriented</h4>
                 <p className="body-small">Strategies that scale with your business</p>
@@ -68,7 +111,11 @@ const About = () => {
           
           <div className="dark-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '40px' }}>
             {testimonials.map((testimonial) => (
-              <div key={testimonial.id} className="testimonial-card">
+              <div key={testimonial.id} className="testimonial-card" style={{
+                background: 'rgba(18, 18, 18, 0.9)',
+                backdropFilter: 'blur(10px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)'
+              }}>
                 <p className="body-medium" style={{ marginBottom: '24px', fontStyle: 'italic' }}>
                   "{testimonial.text}"
                 </p>

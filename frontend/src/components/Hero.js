@@ -18,8 +18,34 @@ const Hero = () => {
   };
 
   return (
-    <section id="home" className="dark-container" style={{ paddingTop: '160px', paddingBottom: '100px' }}>
-      <div className="dark-content-container">
+    <section 
+      id="home" 
+      className="dark-container" 
+      style={{ 
+        paddingTop: '160px', 
+        paddingBottom: '100px',
+        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url("https://images.unsplash.com/photo-1617449512807-7401d38e5c29")',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundAttachment: 'fixed',
+        position: 'relative'
+      }}
+    >
+      {/* Overlay pattern */}
+      <div style={{
+        position: 'absolute',
+        top: 0,
+        left: 0,
+        right: 0,
+        bottom: 0,
+        backgroundImage: `
+          radial-gradient(circle at 25% 25%, rgba(0, 255, 209, 0.05) 0%, transparent 50%),
+          radial-gradient(circle at 75% 75%, rgba(0, 255, 209, 0.03) 0%, transparent 50%)
+        `,
+        pointerEvents: 'none'
+      }}></div>
+
+      <div className="dark-content-container" style={{ position: 'relative', zIndex: 2 }}>
         <div style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
           <h1 className="display-huge" style={{ marginBottom: '32px' }}>
             {companyInfo.name}
@@ -44,7 +70,13 @@ const Hero = () => {
           {/* Key Stats */}
           <div className="dark-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '40px', padding: '60px 0 0' }}>
             <div style={{ textAlign: 'center' }}>
-              <div style={{ background: 'var(--bg-secondary)', padding: '24px', marginBottom: '16px' }}>
+              <div style={{ 
+                background: 'rgba(18, 18, 18, 0.8)', 
+                padding: '24px', 
+                marginBottom: '16px',
+                backdropFilter: 'blur(10px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)'
+              }}>
                 <Users size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
               <h3 className="heading-2">22+ Years</h3>
@@ -52,7 +84,13 @@ const Hero = () => {
             </div>
             
             <div style={{ textAlign: 'center' }}>
-              <div style={{ background: 'var(--bg-secondary)', padding: '24px', marginBottom: '16px' }}>
+              <div style={{ 
+                background: 'rgba(18, 18, 18, 0.8)', 
+                padding: '24px', 
+                marginBottom: '16px',
+                backdropFilter: 'blur(10px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)'
+              }}>
                 <Shield size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
               <h3 className="heading-2">UAE Freezone</h3>
@@ -60,7 +98,13 @@ const Hero = () => {
             </div>
             
             <div style={{ textAlign: 'center' }}>
-              <div style={{ background: 'var(--bg-secondary)', padding: '24px', marginBottom: '16px' }}>
+              <div style={{ 
+                background: 'rgba(18, 18, 18, 0.8)', 
+                padding: '24px', 
+                marginBottom: '16px',
+                backdropFilter: 'blur(10px)',
+                border: '1px solid rgba(255, 255, 255, 0.1)'
+              }}>
                 <Zap size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
               <h3 className="heading-2">Comprehensive</h3>

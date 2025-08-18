@@ -1,4 +1,5 @@
 import React from 'react';
+import Logo from './Logo';
 import { navigationItems } from '../mock';
 
 const Header = () => {
@@ -11,9 +12,7 @@ const Header = () => {
 
   return (
     <header className="dark-header">
-      <div className="dark-logo">
-        Qore Team
-      </div>
+      <Logo size={40} />
       <nav className="dark-nav">
         {navigationItems.map((item) => (
           <button
