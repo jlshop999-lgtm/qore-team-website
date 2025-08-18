@@ -20,10 +20,9 @@ const Hero = () => {
   return (
     <section 
       id="home" 
-      className="dark-container" 
+      className="dark-container section-padding" 
       style={{ 
-        paddingTop: '160px', 
-        paddingBottom: '100px',
+        paddingTop: '160px',
         backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab")',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
@@ -46,19 +45,19 @@ const Hero = () => {
       }}></div>
 
       <div className="dark-content-container" style={{ position: 'relative', zIndex: 2 }}>
-        <div style={{ maxWidth: '800px', margin: '0 auto', textAlign: 'center' }}>
-          <h1 className="display-huge" style={{ marginBottom: '32px' }}>
+        <div className="text-center max-w-800 mx-auto">
+          <h1 className="display-huge mb-32">
             {companyInfo.name}
           </h1>
-          <p className="display-medium" style={{ marginBottom: '48px', color: 'var(--text-secondary)' }}>
+          <p className="display-medium mb-48" style={{ color: 'var(--text-secondary)' }}>
             {companyInfo.tagline}
           </p>
-          <p className="body-large" style={{ marginBottom: '60px', maxWidth: '600px', margin: '0 auto 60px' }}>
+          <p className="body-large mb-64 max-w-600 mx-auto">
             Global business consultancy specializing in IT solutions, management consulting, and compliance services. 
             Founded in {companyInfo.founded} with {companyInfo.principalDirector.experience} of proven international expertise.
           </p>
           
-          <div style={{ display: 'flex', gap: '24px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '80px' }}>
+          <div className="flex flex-center flex-wrap gap-24 mb-80">
             <button className="btn-primary" onClick={scrollToContact}>
               Schedule Consultation <ArrowRight size={20} />
             </button>
@@ -68,46 +67,28 @@ const Hero = () => {
           </div>
 
           {/* Key Stats */}
-          <div className="dark-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '40px', padding: '60px 0 0' }}>
-            <div style={{ textAlign: 'center' }}>
-              <div style={{ 
-                background: 'rgba(18, 18, 18, 0.8)', 
-                padding: '24px', 
-                marginBottom: '16px',
-                backdropFilter: 'blur(10px)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
-              }}>
+          <div className="dark-grid grid-3" style={{ paddingTop: '60px' }}>
+            <div className="text-center">
+              <div className="glass-card mb-16">
                 <Users size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
-              <h3 className="heading-2">22+ Years</h3>
+              <h3 className="heading-2 mb-8">22+ Years</h3>
               <p className="body-small">Global Experience</p>
             </div>
             
-            <div style={{ textAlign: 'center' }}>
-              <div style={{ 
-                background: 'rgba(18, 18, 18, 0.8)', 
-                padding: '24px', 
-                marginBottom: '16px',
-                backdropFilter: 'blur(10px)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
-              }}>
+            <div className="text-center">
+              <div className="glass-card mb-16">
                 <Shield size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
-              <h3 className="heading-2">International</h3>
+              <h3 className="heading-2 mb-8">International</h3>
               <p className="body-small">Compliance Experts</p>
             </div>
             
-            <div style={{ textAlign: 'center' }}>
-              <div style={{ 
-                background: 'rgba(18, 18, 18, 0.8)', 
-                padding: '24px', 
-                marginBottom: '16px',
-                backdropFilter: 'blur(10px)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
-              }}>
+            <div className="text-center">
+              <div className="glass-card mb-16">
                 <Zap size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
-              <h3 className="heading-2">Comprehensive</h3>
+              <h3 className="heading-2 mb-8">Comprehensive</h3>
               <p className="body-small">Global IT & Business Solutions</p>
             </div>
           </div>

@@ -74,10 +74,8 @@ const Contact = () => {
   return (
     <section 
       id="contact" 
-      className="dark-container" 
+      className="dark-container section-padding"
       style={{ 
-        paddingTop: '100px', 
-        paddingBottom: '100px',
         backgroundImage: `
           linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9)), 
           url("https://images.unsplash.com/photo-1557804506-669a67965ba0")
@@ -103,101 +101,59 @@ const Contact = () => {
       }}></div>
 
       <div className="dark-content-container" style={{ position: 'relative', zIndex: 2 }}>
-        <div style={{ textAlign: 'center', marginBottom: '80px' }}>
-          <h2 className="display-large" style={{ marginBottom: '24px' }}>
+        <div className="text-center mb-80">
+          <h2 className="display-large mb-24">
             Get In Touch
           </h2>
-          <p className="body-large" style={{ maxWidth: '600px', margin: '0 auto' }}>
+          <p className="body-large max-w-600 mx-auto">
             Ready to enhance your company's core? Contact us today for a consultation and discover how we can help your business thrive globally.
           </p>
         </div>
 
-        <div className="dark-grid" style={{ gridTemplateColumns: '1fr 1fr', gap: '80px', alignItems: 'start' }}>
+        <div className="dark-grid grid-2" style={{ alignItems: 'start' }}>
           {/* Contact Information */}
           <div>
-            <h3 className="heading-1" style={{ marginBottom: '32px' }}>
+            <h3 className="heading-1 mb-32">
               Contact Information
             </h3>
             
-            <div style={{ marginBottom: '32px' }}>
-              <div style={{ 
-                display: 'flex', 
-                alignItems: 'center', 
-                gap: '16px', 
-                marginBottom: '24px',
-                background: 'rgba(18, 18, 18, 0.8)',
-                padding: '20px',
-                backdropFilter: 'blur(10px)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
-              }}>
-                <Mail size={24} color="var(--brand-primary)" />
+            <div className="mb-32">
+              <div className="glass-card mb-24 flex gap-16">
+                <Mail size={24} color="var(--brand-primary)" style={{ flexShrink: 0 }} />
                 <div>
-                  <h4 className="heading-3">Email</h4>
+                  <h4 className="heading-3 mb-8">Email</h4>
                   <p className="body-medium">{contactInfo.email}</p>
                 </div>
               </div>
               
-              <div style={{ 
-                display: 'flex', 
-                alignItems: 'center', 
-                gap: '16px', 
-                marginBottom: '24px',
-                background: 'rgba(18, 18, 18, 0.8)',
-                padding: '20px',
-                backdropFilter: 'blur(10px)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
-              }}>
-                <Phone size={24} color="var(--brand-primary)" />
+              <div className="glass-card mb-24 flex gap-16">
+                <Phone size={24} color="var(--brand-primary)" style={{ flexShrink: 0 }} />
                 <div>
-                  <h4 className="heading-3">Phone</h4>
+                  <h4 className="heading-3 mb-8">Phone</h4>
                   <p className="body-medium">{contactInfo.phone}</p>
                 </div>
               </div>
               
-              <div style={{ 
-                display: 'flex', 
-                alignItems: 'center', 
-                gap: '16px', 
-                marginBottom: '24px',
-                background: 'rgba(18, 18, 18, 0.8)',
-                padding: '20px',
-                backdropFilter: 'blur(10px)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
-              }}>
-                <MapPin size={24} color="var(--brand-primary)" />
+              <div className="glass-card mb-24 flex gap-16">
+                <MapPin size={24} color="var(--brand-primary)" style={{ flexShrink: 0 }} />
                 <div>
-                  <h4 className="heading-3">Address</h4>
+                  <h4 className="heading-3 mb-8">Address</h4>
                   <p className="body-medium">{contactInfo.address}</p>
                 </div>
               </div>
               
-              <div style={{ 
-                display: 'flex', 
-                alignItems: 'center', 
-                gap: '16px', 
-                marginBottom: '24px',
-                background: 'rgba(18, 18, 18, 0.8)',
-                padding: '20px',
-                backdropFilter: 'blur(10px)',
-                border: '1px solid rgba(255, 255, 255, 0.1)'
-              }}>
-                <Clock size={24} color="var(--brand-primary)" />
+              <div className="glass-card flex gap-16">
+                <Clock size={24} color="var(--brand-primary)" style={{ flexShrink: 0 }} />
                 <div>
-                  <h4 className="heading-3">Business Hours</h4>
+                  <h4 className="heading-3 mb-8">Business Hours</h4>
                   <p className="body-medium">{contactInfo.hours}</p>
                 </div>
               </div>
             </div>
 
             {/* Quick Consultation Booking */}
-            <div style={{ 
-              background: 'rgba(18, 18, 18, 0.9)', 
-              padding: '32px', 
-              marginTop: '40px',
-              backdropFilter: 'blur(15px)',
-              border: '1px solid rgba(0, 255, 209, 0.2)'
-            }}>
-              <h4 className="heading-2" style={{ marginBottom: '24px', display: 'flex', alignItems: 'center', gap: '12px' }}>
+            <div className="glass-card" style={{ border: '1px solid rgba(0, 255, 209, 0.2)' }}>
+              <h4 className="heading-2 mb-24 flex gap-12">
                 <Calendar size={24} color="var(--brand-primary)" />
                 Schedule Global Consultation
               </h4>
@@ -239,7 +195,7 @@ const Contact = () => {
                   />
                 </div>
                 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+                <div className="dark-grid grid-2">
                   <div className="form-group">
                     <label className="form-label">Preferred Date</label>
                     <input
@@ -290,7 +246,7 @@ const Contact = () => {
                   </select>
                 </div>
                 
-                <button type="submit" className="btn-primary" style={{ width: '100%' }}>
+                <button type="submit" className="btn-primary w-full">
                   Schedule Consultation <Calendar size={20} />
                 </button>
               </form>
@@ -298,13 +254,8 @@ const Contact = () => {
           </div>
 
           {/* Contact Form */}
-          <div style={{
-            background: 'rgba(18, 18, 18, 0.9)',
-            padding: '40px',
-            backdropFilter: 'blur(15px)',
-            border: '1px solid rgba(255, 255, 255, 0.1)'
-          }}>
-            <h3 className="heading-1" style={{ marginBottom: '32px', display: 'flex', alignItems: 'center', gap: '12px' }}>
+          <div className="glass-card">
+            <h3 className="heading-1 mb-32 flex gap-12">
               <MessageSquare size={28} color="var(--brand-primary)" />
               Send Message
             </h3>
@@ -385,7 +336,7 @@ const Contact = () => {
                 />
               </div>
               
-              <button type="submit" className="btn-primary" style={{ width: '100%' }}>
+              <button type="submit" className="btn-primary w-full">
                 Send Message <Send size={20} />
               </button>
             </form>

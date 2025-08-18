@@ -27,29 +27,32 @@ const Services = () => {
   };
 
   return (
-    <section id="services" className="dark-container" style={{ paddingTop: '100px', paddingBottom: '100px' }}>
+    <section id="services" className="dark-container section-padding">
       <div className="dark-content-container">
-        <div style={{ textAlign: 'center', marginBottom: '80px' }}>
-          <h2 className="display-large" style={{ marginBottom: '24px' }}>
+        <div className="text-center mb-80">
+          <h2 className="display-large mb-24">
             Our Global Services
           </h2>
-          <p className="body-large" style={{ maxWidth: '600px', margin: '0 auto' }}>
+          <p className="body-large max-w-600 mx-auto">
             Comprehensive consultancy services designed to enhance your company's performance and compliance across international markets.
           </p>
         </div>
 
-        <div className="dark-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))' }}>
+        <div className="dark-grid grid-2">
           {services.map((service) => {
             const IconComponent = iconMap[service.id];
             const backgroundImage = backgroundImages[service.id];
             
             return (
-              <div key={service.id} className="service-card dark-hover" style={{
+              <div key={service.id} className="service-card hover-lift" style={{
                 backgroundImage: `linear-gradient(rgba(18, 18, 18, 0.95), rgba(18, 18, 18, 0.9)), url("${backgroundImage}")`,
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 position: 'relative',
-                overflow: 'hidden'
+                overflow: 'hidden',
+                minHeight: '400px',
+                display: 'flex',
+                flexDirection: 'column'
               }}>
                 {/* Subtle pattern overlay */}
                 <div style={{
@@ -62,29 +65,36 @@ const Services = () => {
                   pointerEvents: 'none'
                 }}></div>
 
-                <div style={{ position: 'relative', zIndex: 2 }}>
-                  <div style={{ marginBottom: '24px' }}>
+                <div style={{ position: 'relative', zIndex: 2, flex: 1, display: 'flex', flexDirection: 'column' }}>
+                  <div className="mb-24">
                     <IconComponent size={48} color="var(--brand-primary)" />
                   </div>
                   
-                  <h3 className="heading-1" style={{ marginBottom: '16px' }}>
+                  <h3 className="heading-1 mb-16">
                     {service.title}
                   </h3>
                   
-                  <p className="body-medium" style={{ marginBottom: '24px' }}>
+                  <p className="body-medium mb-24" style={{ flex: 1 }}>
                     {service.description}
                   </p>
                   
                   <ul style={{ listStyle: 'none', padding: 0, marginBottom: '32px' }}>
                     {service.features.map((feature, index) => (
-                      <li key={index} style={{ marginBottom: '8px', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                        <div style={{ width: '4px', height: '4px', background: 'var(--brand-primary)', borderRadius: '50%' }}></div>
+                      <li key={index} className="flex gap-8 mb-8">
+                        <div style={{ 
+                          width: '4px', 
+                          height: '4px', 
+                          background: 'var(--brand-primary)', 
+                          borderRadius: '50%',
+                          marginTop: '8px',
+                          flexShrink: 0
+                        }}></div>
                         <span className="body-small">{feature}</span>
                       </li>
                     ))}
                   </ul>
                   
-                  <button className="btn-secondary" onClick={scrollToContact}>
+                  <button className="btn-secondary" onClick={scrollToContact} style={{ marginTop: 'auto' }}>
                     Learn More <ArrowRight size={16} />
                   </button>
                 </div>
