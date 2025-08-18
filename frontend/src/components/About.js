@@ -1,0 +1,92 @@
+import React from 'react';
+import { Award, Target, Users2, TrendingUp } from 'lucide-react';
+import { companyInfo, testimonials } from '../mock';
+
+const About = () => {
+  return (
+    <section id="about" className="dark-container" style={{ paddingTop: '100px', paddingBottom: '100px' }}>
+      <div className="dark-content-container">
+        <div style={{ textAlign: 'center', marginBottom: '80px' }}>
+          <h2 className="display-large" style={{ marginBottom: '24px' }}>
+            About Qore Team
+          </h2>
+          <p className="body-large" style={{ maxWidth: '600px', margin: '0 auto' }}>
+            {companyInfo.description}
+          </p>
+        </div>
+
+        {/* Company Story */}
+        <div style={{ marginBottom: '80px' }}>
+          <div className="dark-grid" style={{ gridTemplateColumns: '1fr 1fr', alignItems: 'center', gap: '60px' }}>
+            <div>
+              <h3 className="display-medium" style={{ marginBottom: '24px' }}>
+                Founded in {companyInfo.founded}
+              </h3>
+              <p className="body-medium" style={{ marginBottom: '32px' }}>
+                Qore Team was established to bridge the gap between traditional business management and modern IT solutions. 
+                Our mission is to empower UAE freezone companies with comprehensive consultancy services that drive growth and ensure compliance.
+              </p>
+              <p className="body-medium" style={{ marginBottom: '32px' }}>
+                With our principal director bringing over {companyInfo.principalDirector.experience} in {companyInfo.principalDirector.expertise}, 
+                we understand the unique challenges businesses face in the rapidly evolving UAE market.
+              </p>
+            </div>
+            
+            <div className="dark-grid" style={{ gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
+              <div style={{ background: 'var(--bg-secondary)', padding: '32px', textAlign: 'center' }}>
+                <Award size={32} color="var(--brand-primary)" style={{ margin: '0 auto 16px' }} />
+                <h4 className="heading-3">Expert Leadership</h4>
+                <p className="body-small">22+ years of proven experience</p>
+              </div>
+              
+              <div style={{ background: 'var(--bg-secondary)', padding: '32px', textAlign: 'center' }}>
+                <Target size={32} color="var(--brand-primary)" style={{ margin: '0 auto 16px' }} />
+                <h4 className="heading-3">UAE Focused</h4>
+                <p className="body-small">Specialized freezone expertise</p>
+              </div>
+              
+              <div style={{ background: 'var(--bg-secondary)', padding: '32px', textAlign: 'center' }}>
+                <Users2 size={32} color="var(--brand-primary)" style={{ margin: '0 auto 16px' }} />
+                <h4 className="heading-3">Client-Centric</h4>
+                <p className="body-small">Tailored solutions for every business</p>
+              </div>
+              
+              <div style={{ background: 'var(--bg-secondary)', padding: '32px', textAlign: 'center' }}>
+                <TrendingUp size={32} color="var(--brand-primary)" style={{ margin: '0 auto 16px' }} />
+                <h4 className="heading-3">Growth Oriented</h4>
+                <p className="body-small">Strategies that scale with your business</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* Testimonials */}
+        <div>
+          <h3 className="display-medium" style={{ textAlign: 'center', marginBottom: '60px' }}>
+            What Our Clients Say
+          </h3>
+          
+          <div className="dark-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '40px' }}>
+            {testimonials.map((testimonial) => (
+              <div key={testimonial.id} className="testimonial-card">
+                <p className="body-medium" style={{ marginBottom: '24px', fontStyle: 'italic' }}>
+                  "{testimonial.text}"
+                </p>
+                <div>
+                  <h4 className="heading-3" style={{ marginBottom: '4px' }}>
+                    {testimonial.name}
+                  </h4>
+                  <p className="body-small" style={{ color: 'var(--brand-primary)' }}>
+                    {testimonial.company}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default About;
