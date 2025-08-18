@@ -197,10 +197,10 @@ const Footer = () => {
             gap: '16px'
           }}>
             <p className="body-small" style={{ color: 'var(--text-muted)' }}>
-              © 2025 Qore Team. All rights reserved. | Designed with precision for UAE freezone excellence.
+              © 2025 Qore Team. All rights reserved. | Designed with precision for global business excellence.
             </p>
             <p className="body-small" style={{ color: 'var(--brand-primary)', fontWeight: 500 }}>
-              UAE Freezone Business Consultancy | IT Solutions | Compliance Services
+              Global Business Consultancy | IT Solutions | International Compliance Services
             </p>
           </div>
         </div>
