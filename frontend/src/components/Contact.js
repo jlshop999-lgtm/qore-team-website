@@ -80,7 +80,7 @@ const Contact = () => {
         paddingBottom: '100px',
         backgroundImage: `
           linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.9)), 
-          url("https://images.unsplash.com/photo-1728418609202-d22c20baa9b6")
+          url("https://images.unsplash.com/photo-1557804506-669a67965ba0")
         `,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
@@ -108,7 +108,7 @@ const Contact = () => {
             Get In Touch
           </h2>
           <p className="body-large" style={{ maxWidth: '600px', margin: '0 auto' }}>
-            Ready to enhance your company's core? Contact us today for a consultation and discover how we can help your business thrive.
+            Ready to enhance your company's core? Contact us today for a consultation and discover how we can help your business thrive globally.
           </p>
         </div>
 
@@ -199,7 +199,7 @@ const Contact = () => {
             }}>
               <h4 className="heading-2" style={{ marginBottom: '24px', display: 'flex', alignItems: 'center', gap: '12px' }}>
                 <Calendar size={24} color="var(--brand-primary)" />
-                Schedule Consultation
+                Schedule Global Consultation
               </h4>
               
               <form onSubmit={handleConsultationSubmit}>
@@ -253,7 +253,7 @@ const Contact = () => {
                   </div>
                   
                   <div className="form-group">
-                    <label className="form-label">Preferred Time</label>
+                    <label className="form-label">Preferred Time (UTC)</label>
                     <select
                       name="time"
                       value={consultationData.time}
@@ -262,12 +262,12 @@ const Contact = () => {
                       required
                     >
                       <option value="">Select Time</option>
-                      <option value="09:00">9:00 AM</option>
-                      <option value="10:00">10:00 AM</option>
-                      <option value="11:00">11:00 AM</option>
-                      <option value="14:00">2:00 PM</option>
-                      <option value="15:00">3:00 PM</option>
-                      <option value="16:00">4:00 PM</option>
+                      <option value="09:00">9:00 AM UTC</option>
+                      <option value="10:00">10:00 AM UTC</option>
+                      <option value="11:00">11:00 AM UTC</option>
+                      <option value="14:00">2:00 PM UTC</option>
+                      <option value="15:00">3:00 PM UTC</option>
+                      <option value="16:00">4:00 PM UTC</option>
                     </select>
                   </div>
                 </div>
@@ -380,7 +380,7 @@ const Contact = () => {
                   value={formData.message}
                   onChange={handleInputChange}
                   className="form-input form-textarea"
-                  placeholder="Tell us about your business needs..."
+                  placeholder="Tell us about your global business needs..."
                   required
                 />
               </div>

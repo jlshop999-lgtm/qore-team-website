@@ -24,7 +24,7 @@ const Hero = () => {
       style={{ 
         paddingTop: '160px', 
         paddingBottom: '100px',
-        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url("https://images.unsplash.com/photo-1617449512807-7401d38e5c29")',
+        backgroundImage: 'linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)), url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab")',
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         backgroundAttachment: 'fixed',
@@ -54,8 +54,8 @@ const Hero = () => {
             {companyInfo.tagline}
           </p>
           <p className="body-large" style={{ marginBottom: '60px', maxWidth: '600px', margin: '0 auto 60px' }}>
-            Leading UAE freezone consultancy specializing in business management, IT solutions, and compliance services. 
-            Founded in {companyInfo.founded} with {companyInfo.principalDirector.experience} of proven expertise.
+            Global business consultancy specializing in IT solutions, management consulting, and compliance services. 
+            Founded in {companyInfo.founded} with {companyInfo.principalDirector.experience} of proven international expertise.
           </p>
           
           <div style={{ display: 'flex', gap: '24px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '80px' }}>
@@ -80,7 +80,7 @@ const Hero = () => {
                 <Users size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
               <h3 className="heading-2">22+ Years</h3>
-              <p className="body-small">Industry Experience</p>
+              <p className="body-small">Global Experience</p>
             </div>
             
             <div style={{ textAlign: 'center' }}>
@@ -93,7 +93,7 @@ const Hero = () => {
               }}>
                 <Shield size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
-              <h3 className="heading-2">UAE Freezone</h3>
+              <h3 className="heading-2">International</h3>
               <p className="body-small">Compliance Experts</p>
             </div>
             
@@ -108,7 +108,7 @@ const Hero = () => {
                 <Zap size={32} color="var(--brand-primary)" style={{ margin: '0 auto' }} />
               </div>
               <h3 className="heading-2">Comprehensive</h3>
-              <p className="body-small">IT & Business Solutions</p>
+              <p className="body-small">Global IT & Business Solutions</p>
             </div>
           </div>
         </div>
