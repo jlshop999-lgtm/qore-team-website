@@ -40,7 +40,7 @@ const Footer = () => {
                 <Logo size={48} />
               </div>
               <p className="body-medium" style={{ marginBottom: '24px' }}>
-                We enhance your company core through comprehensive IT and management consultancy services in the UAE freezone market.
+                We enhance your company core through comprehensive IT and management consultancy services across global markets.
               </p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 <div style={{ 
