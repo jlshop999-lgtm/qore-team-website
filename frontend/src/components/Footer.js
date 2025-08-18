@@ -31,49 +31,40 @@ const Footer = () => {
         pointerEvents: 'none'
       }}></div>
 
-      <div className="dark-full-container" style={{ paddingTop: '60px', paddingBottom: '40px', position: 'relative', zIndex: 2 }}>
+      <div className="dark-container section-padding-small" style={{ position: 'relative', zIndex: 2 }}>
         <div className="dark-content-container">
-          <div className="dark-grid" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '40px', marginBottom: '40px' }}>
+          <div className="dark-grid grid-4 mb-48">
             {/* Company Info with Logo */}
             <div>
-              <div style={{ marginBottom: '24px' }}>
+              <div className="mb-24">
                 <Logo size={48} />
               </div>
-              <p className="body-medium" style={{ marginBottom: '24px' }}>
+              <p className="body-medium mb-24">
                 We enhance your company core through comprehensive IT and management consultancy services across global markets.
               </p>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-                <div style={{ 
-                  display: 'flex', 
-                  alignItems: 'center', 
-                  gap: '12px',
-                  padding: '8px',
+              <div className="flex flex-col gap-12">
+                <div className="flex gap-12" style={{ 
+                  padding: '12px',
                   background: 'rgba(0, 255, 209, 0.05)',
                   borderRadius: '4px'
                 }}>
-                  <Mail size={16} color="var(--brand-primary)" />
+                  <Mail size={16} color="var(--brand-primary)" style={{ flexShrink: 0, marginTop: '2px' }} />
                   <span className="body-small">{contactInfo.email}</span>
                 </div>
-                <div style={{ 
-                  display: 'flex', 
-                  alignItems: 'center', 
-                  gap: '12px',
-                  padding: '8px',
+                <div className="flex gap-12" style={{ 
+                  padding: '12px',
                   background: 'rgba(0, 255, 209, 0.05)',
                   borderRadius: '4px'
                 }}>
-                  <Phone size={16} color="var(--brand-primary)" />
+                  <Phone size={16} color="var(--brand-primary)" style={{ flexShrink: 0, marginTop: '2px' }} />
                   <span className="body-small">{contactInfo.phone}</span>
                 </div>
-                <div style={{ 
-                  display: 'flex', 
-                  alignItems: 'center', 
-                  gap: '12px',
-                  padding: '8px',
+                <div className="flex gap-12" style={{ 
+                  padding: '12px',
                   background: 'rgba(0, 255, 209, 0.05)',
                   borderRadius: '4px'
                 }}>
-                  <MapPin size={16} color="var(--brand-primary)" />
+                  <MapPin size={16} color="var(--brand-primary)" style={{ flexShrink: 0, marginTop: '2px' }} />
                   <span className="body-small">{contactInfo.address}</span>
                 </div>
               </div>
@@ -81,24 +72,21 @@ const Footer = () => {
 
             {/* Services */}
             <div>
-              <h4 className="heading-3" style={{ marginBottom: '24px', color: 'var(--brand-primary)' }}>
+              <h4 className="heading-3 mb-24" style={{ color: 'var(--brand-primary)' }}>
                 Our Services
               </h4>
-              <ul style={{ listStyle: 'none', padding: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <ul style={{ listStyle: 'none', padding: 0 }} className="flex flex-col gap-12">
                 {services.map((service) => (
                   <li key={service.id}>
                     <button
                       onClick={() => scrollToSection('#services')}
-                      className="body-small"
+                      className="body-small smooth-transition text-left"
                       style={{ 
                         background: 'none', 
                         border: 'none', 
                         color: 'var(--text-secondary)', 
                         cursor: 'pointer',
-                        textAlign: 'left',
                         padding: '8px 0',
-                        transition: 'all 0.3s ease',
-                        position: 'relative'
                       }}
                       onMouseEnter={(e) => {
                         e.target.style.color = 'var(--brand-primary)';
@@ -118,10 +106,10 @@ const Footer = () => {
 
             {/* Quick Links */}
             <div>
-              <h4 className="heading-3" style={{ marginBottom: '24px', color: 'var(--brand-primary)' }}>
+              <h4 className="heading-3 mb-24" style={{ color: 'var(--brand-primary)' }}>
                 Quick Links
               </h4>
-              <ul style={{ listStyle: 'none', padding: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <ul style={{ listStyle: 'none', padding: 0 }} className="flex flex-col gap-12">
                 {[
                   { name: 'Home', href: '#home' },
                   { name: 'About Us', href: '#about' },
@@ -131,15 +119,13 @@ const Footer = () => {
                   <li key={link.name}>
                     <button
                       onClick={() => scrollToSection(link.href)}
-                      className="body-small"
+                      className="body-small smooth-transition text-left"
                       style={{ 
                         background: 'none', 
                         border: 'none', 
                         color: 'var(--text-secondary)', 
                         cursor: 'pointer',
-                        textAlign: 'left',
                         padding: '8px 0',
-                        transition: 'all 0.3s ease'
                       }}
                       onMouseEnter={(e) => {
                         e.target.style.color = 'var(--brand-primary)';
@@ -159,7 +145,7 @@ const Footer = () => {
 
             {/* Business Hours & CTA */}
             <div>
-              <h4 className="heading-3" style={{ marginBottom: '24px', color: 'var(--brand-primary)' }}>
+              <h4 className="heading-3 mb-24" style={{ color: 'var(--brand-primary)' }}>
                 Business Hours
               </h4>
               <div style={{
@@ -167,9 +153,8 @@ const Footer = () => {
                 padding: '20px',
                 borderRadius: '4px',
                 border: '1px solid rgba(0, 255, 209, 0.1)',
-                marginBottom: '24px'
-              }}>
-                <p className="body-small" style={{ marginBottom: '12px', fontWeight: 500 }}>
+              }} className="mb-24">
+                <p className="body-small mb-12" style={{ fontWeight: 500 }}>
                   {contactInfo.hours}
                 </p>
                 <p className="body-small" style={{ color: 'var(--text-muted)' }}>
@@ -178,8 +163,8 @@ const Footer = () => {
               </div>
               <button
                 onClick={() => scrollToSection('#contact')}
-                className="btn-primary"
-                style={{ fontSize: '14px', padding: '12px 20px', minHeight: '44px', width: '100%' }}
+                className="btn-primary w-full"
+                style={{ fontSize: '14px', padding: '12px 20px', minHeight: '44px' }}
               >
                 Schedule Meeting <ExternalLink size={14} />
               </button>
@@ -187,14 +172,9 @@ const Footer = () => {
           </div>
 
           {/* Bottom Bar */}
-          <div style={{ 
+          <div className="flex flex-between flex-wrap gap-16" style={{ 
             borderTop: '1px solid var(--border-subtle)', 
-            paddingTop: '24px', 
-            display: 'flex', 
-            justifyContent: 'space-between', 
-            alignItems: 'center',
-            flexWrap: 'wrap',
-            gap: '16px'
+            paddingTop: '24px'
           }}>
             <p className="body-small" style={{ color: 'var(--text-muted)' }}>
               © 2025 Qore Team. All rights reserved. | Designed with precision for global business excellence.
