@@ -1,0 +1,73 @@
+/*
+Theme Name: Qore Team
+Description: Modern dark theme for Qore Team global consultancy website
+Author: Qore Team Development
+Version: 1.0
+License: GPL v2 or later
+Text Domain: qore-team
+*/
+
+/* Import JetBrains Mono font */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;200;300;400;500;600;700;800&display=swap');
+
+/* Dark Theme Color System */
+:root {
+  /* Backgrounds - Dark Theme Foundation */
+  --bg-primary: #000000;           /* Main page background */
+  --bg-secondary: #121212;         /* Card/section backgrounds */
+  --bg-overlay: rgba(255, 255, 255, 0.1); /* Subtle overlays */
+  
+  /* Text - High Contrast for Dark Theme */
+  --text-primary: #FFFFFF;         /* Main headings and content */
+  --text-secondary: rgba(255, 255, 255, 0.85); /* Supporting text */
+  --text-muted: #4D4D4D;           /* Muted text, navigation */
+  
+  /* Borders - Subtle Dark Theme */
+  --border-subtle: rgba(255, 255, 255, 0.25); /* Subtle separators */
+  --border-medium: rgba(255, 255, 255, 0.4);  /* Standard borders */
+  
+  /* MAIN ACCENT COLORS - Brand Colors Only */
+  --brand-primary: #00FFD1;        /* Primary brand cyan-green */
+  --brand-hover: rgba(0, 255, 209, 0.1); /* Hover backgrounds */
+  --brand-active: #6FD2C0;         /* Active states */
+}
+
+/* WordPress specific resets */
+.wp-block-group {
+  margin: 0;
+}
+
+.alignwide,
+.alignfull {
+  width: auto;
+}
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'JetBrains Mono', 'Inter', system-ui, -apple-system, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* WordPress admin bar adjustment */
+.admin-bar .dark-header {
+  top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+  .admin-bar .dark-header {
+    top: 46px;
+  }
+}
+
+/* Include all the styles from the main style.css file... */
+/* (The rest of the CSS would be identical to the main style.css file) */
